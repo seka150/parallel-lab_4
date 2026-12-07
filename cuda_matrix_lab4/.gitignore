@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.pyc
+A.txt
+B.txt
+C.txt
+cuda_results.csv
+performance_cuda.png
